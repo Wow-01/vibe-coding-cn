@@ -6,6 +6,6 @@ google-auth-oauthlib==1.0.0
 google-auth-httplib2==0.1.0
 google-api-python-client==2.96.0
 PyYAML==6.0.1
-python-dotenv==1.0.0
+python-dotenv==1.2.2
 rich==13.7.1
 InquirerPy==0.3.4
